@@ -1,0 +1,6 @@
+{
+  "name": "Quản trị Bằng cấp & Chứng chỉ Nhân sự",
+  "description": "Hệ thống quản lý, phê duyệt, xác minh bằng cấp và chứng chỉ nhân sự Doanh nghiệp chuẩn SaaS B2B Enterprise",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
